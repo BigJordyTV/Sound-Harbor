@@ -3,6 +3,15 @@ setlocal
 cd /d "%~dp0"
 set "app=%LOCALAPPDATA%\SoundHarbor\versions\2.1.0"
 if /i "%CD%"=="%app%" goto installed
+if exist "SamplePacks\samples-01.zip" (
+    where py >nul 2>nul
+    if not errorlevel 1 (
+        py -3 unpack_samples.py
+    ) else (
+        python unpack_samples.py
+    )
+    if errorlevel 1 goto failed
+)
 if not exist "%app%" mkdir "%app%"
 for %%F in (personal_music.py harbor_library.py catalog.json Samples.txt engine.py editor.py launcher.pyw shortcuts.py requirements.txt README.txt Setup.bat) do (
     copy /Y "%%~F" "%app%\%%~F" >nul
