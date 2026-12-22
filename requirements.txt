@@ -1,0 +1,2 @@
+wxPython>=4.2.3,<5
+pywin32>=308; sys_platform == 'win32'

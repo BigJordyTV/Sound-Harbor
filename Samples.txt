@@ -1,0 +1,561 @@
+Sound Harbor 2.1.0 | Original sample library
+
+These 499 clips were synthesized specifically for this package using
+oscillators, filtered noise, envelopes, rhythm patterns and generated
+melodies. No outside recordings or sampled songs were used. Names describe
+the intended mood. The soundscapes are synthetic, not field recordings.
+
+You may use, edit, loop and mix the included sounds in personal or
+commercial projects without attribution or royalty payments. No exclusive
+rights are promised. These terms apply only to the included library,
+not to files you import yourself.
+
+
+Soundscapes | Rain
+001.ogg  Amber - Rain - light low  12 seconds
+002.ogg  Birch - Rain - light warm  12 seconds
+003.ogg  Copper - Rain - light clear  12 seconds
+004.ogg  Drift - Rain - light bright  12 seconds
+005.ogg  Elm - Rain - gentle low  12 seconds
+006.ogg  Frost - Rain - gentle warm  12 seconds
+007.ogg  Golden - Rain - gentle clear  12 seconds
+008.ogg  Hidden - Rain - gentle bright  12 seconds
+009.ogg  Indigo - Rain - steady low  12 seconds
+010.ogg  Juniper - Rain - steady warm  12 seconds
+011.ogg  Kite - Rain - steady clear  12 seconds
+012.ogg  Lunar - Rain - steady bright  12 seconds
+013.ogg  Mist - Rain - dense low  12 seconds
+014.ogg  North - Rain - dense warm  12 seconds
+015.ogg  Opal - Rain - dense clear  12 seconds
+016.ogg  Pine - Rain - dense bright  12 seconds
+
+Soundscapes | Shoreline
+017.ogg  Amber - Shoreline - light low  12 seconds
+018.ogg  Birch - Shoreline - light warm  12 seconds
+019.ogg  Copper - Shoreline - light clear  12 seconds
+020.ogg  Drift - Shoreline - light bright  12 seconds
+021.ogg  Elm - Shoreline - gentle low  12 seconds
+022.ogg  Frost - Shoreline - gentle warm  12 seconds
+023.ogg  Golden - Shoreline - gentle clear  12 seconds
+024.ogg  Hidden - Shoreline - gentle bright  12 seconds
+025.ogg  Indigo - Shoreline - steady low  12 seconds
+026.ogg  Juniper - Shoreline - steady warm  12 seconds
+027.ogg  Kite - Shoreline - steady clear  12 seconds
+028.ogg  Lunar - Shoreline - steady bright  12 seconds
+029.ogg  Mist - Shoreline - dense low  12 seconds
+030.ogg  North - Shoreline - dense warm  12 seconds
+031.ogg  Opal - Shoreline - dense clear  12 seconds
+032.ogg  Pine - Shoreline - dense bright  12 seconds
+
+Soundscapes | Wind
+033.ogg  Amber - Wind - light low  12 seconds
+034.ogg  Birch - Wind - light warm  12 seconds
+035.ogg  Copper - Wind - light clear  12 seconds
+036.ogg  Drift - Wind - light bright  12 seconds
+037.ogg  Elm - Wind - gentle low  12 seconds
+038.ogg  Frost - Wind - gentle warm  12 seconds
+039.ogg  Golden - Wind - gentle clear  12 seconds
+040.ogg  Hidden - Wind - gentle bright  12 seconds
+041.ogg  Indigo - Wind - steady low  12 seconds
+042.ogg  Juniper - Wind - steady warm  12 seconds
+043.ogg  Kite - Wind - steady clear  12 seconds
+044.ogg  Lunar - Wind - steady bright  12 seconds
+045.ogg  Mist - Wind - dense low  12 seconds
+046.ogg  North - Wind - dense warm  12 seconds
+047.ogg  Opal - Wind - dense clear  12 seconds
+048.ogg  Pine - Wind - dense bright  12 seconds
+
+Soundscapes | Streams
+049.ogg  Amber - Streams - light low  12 seconds
+050.ogg  Birch - Streams - light warm  12 seconds
+051.ogg  Copper - Streams - light clear  12 seconds
+052.ogg  Drift - Streams - light bright  12 seconds
+053.ogg  Elm - Streams - gentle low  12 seconds
+054.ogg  Frost - Streams - gentle warm  12 seconds
+055.ogg  Golden - Streams - gentle clear  12 seconds
+056.ogg  Hidden - Streams - gentle bright  12 seconds
+057.ogg  Indigo - Streams - steady low  12 seconds
+058.ogg  Juniper - Streams - steady warm  12 seconds
+059.ogg  Kite - Streams - steady clear  12 seconds
+060.ogg  Lunar - Streams - steady bright  12 seconds
+061.ogg  Mist - Streams - dense low  12 seconds
+062.ogg  North - Streams - dense warm  12 seconds
+063.ogg  Opal - Streams - dense clear  12 seconds
+064.ogg  Pine - Streams - dense bright  12 seconds
+
+Soundscapes | Thunder
+065.ogg  Amber - Thunder - light low  12 seconds
+066.ogg  Birch - Thunder - light warm  12 seconds
+067.ogg  Copper - Thunder - light clear  12 seconds
+068.ogg  Drift - Thunder - light bright  12 seconds
+069.ogg  Elm - Thunder - gentle low  12 seconds
+070.ogg  Frost - Thunder - gentle warm  12 seconds
+071.ogg  Golden - Thunder - gentle clear  12 seconds
+072.ogg  Hidden - Thunder - gentle bright  12 seconds
+073.ogg  Indigo - Thunder - steady low  12 seconds
+074.ogg  Juniper - Thunder - steady warm  12 seconds
+075.ogg  Kite - Thunder - steady clear  12 seconds
+076.ogg  Lunar - Thunder - steady bright  12 seconds
+077.ogg  Mist - Thunder - dense low  12 seconds
+078.ogg  North - Thunder - dense warm  12 seconds
+079.ogg  Opal - Thunder - dense clear  12 seconds
+080.ogg  Pine - Thunder - dense bright  12 seconds
+
+Soundscapes | Night insects
+081.ogg  Amber - Night insects - light low  12 seconds
+082.ogg  Birch - Night insects - light warm  12 seconds
+083.ogg  Copper - Night insects - light clear  12 seconds
+084.ogg  Drift - Night insects - light bright  12 seconds
+085.ogg  Elm - Night insects - gentle low  12 seconds
+086.ogg  Frost - Night insects - gentle warm  12 seconds
+087.ogg  Golden - Night insects - gentle clear  12 seconds
+088.ogg  Hidden - Night insects - gentle bright  12 seconds
+089.ogg  Indigo - Night insects - steady low  12 seconds
+090.ogg  Juniper - Night insects - steady warm  12 seconds
+091.ogg  Kite - Night insects - steady clear  12 seconds
+092.ogg  Lunar - Night insects - steady bright  12 seconds
+093.ogg  Mist - Night insects - dense low  12 seconds
+094.ogg  North - Night insects - dense warm  12 seconds
+095.ogg  Opal - Night insects - dense clear  12 seconds
+096.ogg  Pine - Night insects - dense bright  12 seconds
+
+Soundscapes | Bird garden
+097.ogg  Amber - Bird garden - light low  12 seconds
+098.ogg  Birch - Bird garden - light warm  12 seconds
+099.ogg  Copper - Bird garden - light clear  12 seconds
+100.ogg  Drift - Bird garden - light bright  12 seconds
+101.ogg  Elm - Bird garden - gentle low  12 seconds
+102.ogg  Frost - Bird garden - gentle warm  12 seconds
+103.ogg  Golden - Bird garden - gentle clear  12 seconds
+104.ogg  Hidden - Bird garden - gentle bright  12 seconds
+105.ogg  Indigo - Bird garden - steady low  12 seconds
+106.ogg  Juniper - Bird garden - steady warm  12 seconds
+107.ogg  Kite - Bird garden - steady clear  12 seconds
+108.ogg  Lunar - Bird garden - steady bright  12 seconds
+109.ogg  Mist - Bird garden - dense low  12 seconds
+110.ogg  North - Bird garden - dense warm  12 seconds
+111.ogg  Opal - Bird garden - dense clear  12 seconds
+112.ogg  Pine - Bird garden - dense bright  12 seconds
+
+Soundscapes | Fireplace
+113.ogg  Amber - Fireplace - light low  12 seconds
+114.ogg  Birch - Fireplace - light warm  12 seconds
+115.ogg  Copper - Fireplace - light clear  12 seconds
+116.ogg  Drift - Fireplace - light bright  12 seconds
+117.ogg  Elm - Fireplace - gentle low  12 seconds
+118.ogg  Frost - Fireplace - gentle warm  12 seconds
+119.ogg  Golden - Fireplace - gentle clear  12 seconds
+120.ogg  Hidden - Fireplace - gentle bright  12 seconds
+121.ogg  Indigo - Fireplace - steady low  12 seconds
+122.ogg  Juniper - Fireplace - steady warm  12 seconds
+123.ogg  Kite - Fireplace - steady clear  12 seconds
+124.ogg  Lunar - Fireplace - steady bright  12 seconds
+125.ogg  Mist - Fireplace - dense low  12 seconds
+126.ogg  North - Fireplace - dense warm  12 seconds
+127.ogg  Opal - Fireplace - dense clear  12 seconds
+128.ogg  Pine - Fireplace - dense bright  12 seconds
+
+Soundscapes | Underwater
+129.ogg  Amber - Underwater - light low  12 seconds
+130.ogg  Birch - Underwater - light warm  12 seconds
+131.ogg  Copper - Underwater - light clear  12 seconds
+132.ogg  Drift - Underwater - light bright  12 seconds
+133.ogg  Elm - Underwater - gentle low  12 seconds
+134.ogg  Frost - Underwater - gentle warm  12 seconds
+135.ogg  Golden - Underwater - gentle clear  12 seconds
+136.ogg  Hidden - Underwater - gentle bright  12 seconds
+137.ogg  Indigo - Underwater - steady low  12 seconds
+138.ogg  Juniper - Underwater - steady warm  12 seconds
+139.ogg  Kite - Underwater - steady clear  12 seconds
+140.ogg  Lunar - Underwater - steady bright  12 seconds
+141.ogg  Mist - Underwater - dense low  12 seconds
+142.ogg  North - Underwater - dense warm  12 seconds
+143.ogg  Opal - Underwater - dense clear  12 seconds
+144.ogg  Pine - Underwater - dense bright  12 seconds
+
+Soundscapes | Rail journey
+145.ogg  Amber - Rail journey - light low  12 seconds
+146.ogg  Birch - Rail journey - light warm  12 seconds
+147.ogg  Copper - Rail journey - light clear  12 seconds
+148.ogg  Drift - Rail journey - light bright  12 seconds
+149.ogg  Elm - Rail journey - gentle low  12 seconds
+150.ogg  Frost - Rail journey - gentle warm  12 seconds
+151.ogg  Golden - Rail journey - gentle clear  12 seconds
+152.ogg  Hidden - Rail journey - gentle bright  12 seconds
+153.ogg  Indigo - Rail journey - steady low  12 seconds
+154.ogg  Juniper - Rail journey - steady warm  12 seconds
+155.ogg  Kite - Rail journey - steady clear  12 seconds
+156.ogg  Lunar - Rail journey - steady bright  12 seconds
+157.ogg  Mist - Rail journey - dense low  12 seconds
+158.ogg  North - Rail journey - dense warm  12 seconds
+159.ogg  Opal - Rail journey - dense clear  12 seconds
+160.ogg  Pine - Rail journey - dense bright  12 seconds
+
+Soundscapes | Workshop
+161.ogg  Amber - Workshop - light low  12 seconds
+162.ogg  Birch - Workshop - light warm  12 seconds
+163.ogg  Copper - Workshop - light clear  12 seconds
+164.ogg  Drift - Workshop - light bright  12 seconds
+165.ogg  Elm - Workshop - gentle low  12 seconds
+166.ogg  Frost - Workshop - gentle warm  12 seconds
+167.ogg  Golden - Workshop - gentle clear  12 seconds
+168.ogg  Hidden - Workshop - gentle bright  12 seconds
+169.ogg  Indigo - Workshop - steady low  12 seconds
+170.ogg  Juniper - Workshop - steady warm  12 seconds
+171.ogg  Kite - Workshop - steady clear  12 seconds
+172.ogg  Lunar - Workshop - steady bright  12 seconds
+173.ogg  Mist - Workshop - dense low  12 seconds
+174.ogg  North - Workshop - dense warm  12 seconds
+175.ogg  Opal - Workshop - dense clear  12 seconds
+176.ogg  Pine - Workshop - dense bright  12 seconds
+
+Soundscapes | City traffic
+177.ogg  Amber - City traffic - light low  12 seconds
+178.ogg  Birch - City traffic - light warm  12 seconds
+179.ogg  Copper - City traffic - light clear  12 seconds
+180.ogg  Drift - City traffic - light bright  12 seconds
+181.ogg  Elm - City traffic - gentle low  12 seconds
+182.ogg  Frost - City traffic - gentle warm  12 seconds
+183.ogg  Golden - City traffic - gentle clear  12 seconds
+184.ogg  Hidden - City traffic - gentle bright  12 seconds
+185.ogg  Indigo - City traffic - steady low  12 seconds
+186.ogg  Juniper - City traffic - steady warm  12 seconds
+187.ogg  Kite - City traffic - steady clear  12 seconds
+188.ogg  Lunar - City traffic - steady bright  12 seconds
+189.ogg  Mist - City traffic - dense low  12 seconds
+190.ogg  North - City traffic - dense warm  12 seconds
+191.ogg  Opal - City traffic - dense clear  12 seconds
+192.ogg  Pine - City traffic - dense bright  12 seconds
+
+Soundscapes | Space flight
+193.ogg  Amber - Space flight - light low  12 seconds
+194.ogg  Birch - Space flight - light warm  12 seconds
+195.ogg  Copper - Space flight - light clear  12 seconds
+196.ogg  Drift - Space flight - light bright  12 seconds
+197.ogg  Elm - Space flight - gentle low  12 seconds
+198.ogg  Frost - Space flight - gentle warm  12 seconds
+199.ogg  Golden - Space flight - gentle clear  12 seconds
+200.ogg  Hidden - Space flight - gentle bright  12 seconds
+201.ogg  Indigo - Space flight - steady low  12 seconds
+202.ogg  Juniper - Space flight - steady warm  12 seconds
+203.ogg  Kite - Space flight - steady clear  12 seconds
+204.ogg  Lunar - Space flight - steady bright  12 seconds
+205.ogg  Mist - Space flight - dense low  12 seconds
+206.ogg  North - Space flight - dense warm  12 seconds
+207.ogg  Opal - Space flight - dense clear  12 seconds
+208.ogg  Pine - Space flight - dense bright  12 seconds
+
+Soundscapes | Glass chimes
+209.ogg  Amber - Glass chimes - light low  12 seconds
+210.ogg  Birch - Glass chimes - light warm  12 seconds
+211.ogg  Copper - Glass chimes - light clear  12 seconds
+212.ogg  Drift - Glass chimes - light bright  12 seconds
+213.ogg  Elm - Glass chimes - gentle low  12 seconds
+214.ogg  Frost - Glass chimes - gentle warm  12 seconds
+215.ogg  Golden - Glass chimes - gentle clear  12 seconds
+216.ogg  Hidden - Glass chimes - gentle bright  12 seconds
+217.ogg  Indigo - Glass chimes - steady low  12 seconds
+218.ogg  Juniper - Glass chimes - steady warm  12 seconds
+219.ogg  Kite - Glass chimes - steady clear  12 seconds
+220.ogg  Lunar - Glass chimes - steady bright  12 seconds
+221.ogg  Mist - Glass chimes - dense low  12 seconds
+222.ogg  North - Glass chimes - dense warm  12 seconds
+223.ogg  Opal - Glass chimes - dense clear  12 seconds
+224.ogg  Pine - Glass chimes - dense bright  12 seconds
+
+Soundscapes | Deep drones
+225.ogg  Amber - Deep drones - light low  12 seconds
+226.ogg  Birch - Deep drones - light warm  12 seconds
+227.ogg  Copper - Deep drones - light clear  12 seconds
+228.ogg  Drift - Deep drones - light bright  12 seconds
+229.ogg  Elm - Deep drones - gentle low  12 seconds
+230.ogg  Frost - Deep drones - gentle warm  12 seconds
+231.ogg  Golden - Deep drones - gentle clear  12 seconds
+232.ogg  Hidden - Deep drones - gentle bright  12 seconds
+233.ogg  Indigo - Deep drones - steady low  12 seconds
+234.ogg  Juniper - Deep drones - steady warm  12 seconds
+235.ogg  Kite - Deep drones - steady clear  12 seconds
+236.ogg  Lunar - Deep drones - steady bright  12 seconds
+237.ogg  Mist - Deep drones - dense low  12 seconds
+238.ogg  North - Deep drones - dense warm  12 seconds
+239.ogg  Opal - Deep drones - dense clear  12 seconds
+240.ogg  Pine - Deep drones - dense bright  12 seconds
+
+Soundscapes | Soft noise
+241.ogg  Amber - Soft noise - light low  12 seconds
+242.ogg  Birch - Soft noise - light warm  12 seconds
+243.ogg  Copper - Soft noise - light clear  12 seconds
+244.ogg  Drift - Soft noise - light bright  12 seconds
+245.ogg  Elm - Soft noise - gentle low  12 seconds
+246.ogg  Frost - Soft noise - gentle warm  12 seconds
+247.ogg  Golden - Soft noise - gentle clear  12 seconds
+248.ogg  Hidden - Soft noise - gentle bright  12 seconds
+249.ogg  Indigo - Soft noise - steady low  12 seconds
+250.ogg  Juniper - Soft noise - steady warm  12 seconds
+251.ogg  Kite - Soft noise - steady clear  12 seconds
+252.ogg  Lunar - Soft noise - steady bright  12 seconds
+253.ogg  Mist - Soft noise - dense low  12 seconds
+254.ogg  North - Soft noise - dense warm  12 seconds
+255.ogg  Opal - Soft noise - dense clear  12 seconds
+256.ogg  Pine - Soft noise - dense bright  12 seconds
+
+Music | Soul keys
+257.ogg  Arrival - Soul keys - 70 BPM  13.71 seconds
+258.ogg  Bluebird - Soul keys - 72 BPM  13.33 seconds
+259.ogg  Clementine - Soul keys - 74 BPM  12.97 seconds
+260.ogg  Daybreak - Soul keys - 76 BPM  12.63 seconds
+261.ogg  Ember - Soul keys - 78 BPM  12.31 seconds
+262.ogg  Feather - Soul keys - 80 BPM  12.0 seconds
+263.ogg  Glow - Soul keys - 82 BPM  11.71 seconds
+264.ogg  Homeward - Soul keys - 84 BPM  11.43 seconds
+265.ogg  Ink - Soul keys - 86 BPM  11.16 seconds
+266.ogg  Joy - Soul keys - 70 BPM  13.71 seconds
+267.ogg  Keepsake - Soul keys - 72 BPM  13.33 seconds
+268.ogg  Lantern - Soul keys - 74 BPM  12.97 seconds
+269.ogg  Marigold - Soul keys - 76 BPM  12.63 seconds
+270.ogg  Nectar - Soul keys - 78 BPM  12.31 seconds
+271.ogg  Orbit - Soul keys - 80 BPM  12.0 seconds
+272.ogg  Promise - Soul keys - 82 BPM  11.71 seconds
+273.ogg  Quartz - Soul keys - 84 BPM  11.43 seconds
+274.ogg  Riverside - Soul keys - 86 BPM  11.16 seconds
+275.ogg  Skylight - Soul keys - 70 BPM  13.71 seconds
+276.ogg  Tide - Soul keys - 72 BPM  13.33 seconds
+277.ogg  Uptown - Soul keys - 74 BPM  12.97 seconds
+278.ogg  Velvet - Soul keys - 76 BPM  12.63 seconds
+279.ogg  Willow - Soul keys - 78 BPM  12.31 seconds
+280.ogg  Crossroads - Soul keys - 80 BPM  12.0 seconds
+281.ogg  Yesterday - Soul keys - 82 BPM  11.71 seconds
+282.ogg  Zenith - Soul keys - 84 BPM  11.43 seconds
+283.ogg  Afterglow - Soul keys - 86 BPM  11.16 seconds
+
+Music | Lo-fi beats
+284.ogg  Arrival - Lo-fi beats - 74 BPM  12.97 seconds
+285.ogg  Bluebird - Lo-fi beats - 76 BPM  12.63 seconds
+286.ogg  Clementine - Lo-fi beats - 78 BPM  12.31 seconds
+287.ogg  Daybreak - Lo-fi beats - 80 BPM  12.0 seconds
+288.ogg  Ember - Lo-fi beats - 82 BPM  11.71 seconds
+289.ogg  Feather - Lo-fi beats - 84 BPM  11.43 seconds
+290.ogg  Glow - Lo-fi beats - 86 BPM  11.16 seconds
+291.ogg  Homeward - Lo-fi beats - 88 BPM  10.91 seconds
+292.ogg  Ink - Lo-fi beats - 90 BPM  10.67 seconds
+293.ogg  Joy - Lo-fi beats - 74 BPM  12.97 seconds
+294.ogg  Keepsake - Lo-fi beats - 76 BPM  12.63 seconds
+295.ogg  Lantern - Lo-fi beats - 78 BPM  12.31 seconds
+296.ogg  Marigold - Lo-fi beats - 80 BPM  12.0 seconds
+297.ogg  Nectar - Lo-fi beats - 82 BPM  11.71 seconds
+298.ogg  Orbit - Lo-fi beats - 84 BPM  11.43 seconds
+299.ogg  Promise - Lo-fi beats - 86 BPM  11.16 seconds
+300.ogg  Quartz - Lo-fi beats - 88 BPM  10.91 seconds
+301.ogg  Riverside - Lo-fi beats - 90 BPM  10.67 seconds
+302.ogg  Skylight - Lo-fi beats - 74 BPM  12.97 seconds
+303.ogg  Tide - Lo-fi beats - 76 BPM  12.63 seconds
+304.ogg  Uptown - Lo-fi beats - 78 BPM  12.31 seconds
+305.ogg  Velvet - Lo-fi beats - 80 BPM  12.0 seconds
+306.ogg  Willow - Lo-fi beats - 82 BPM  11.71 seconds
+307.ogg  Crossroads - Lo-fi beats - 84 BPM  11.43 seconds
+308.ogg  Yesterday - Lo-fi beats - 86 BPM  11.16 seconds
+309.ogg  Zenith - Lo-fi beats - 88 BPM  10.91 seconds
+310.ogg  Afterglow - Lo-fi beats - 90 BPM  10.67 seconds
+
+Music | Island pulse
+311.ogg  Arrival - Island pulse - 98 BPM  9.8 seconds
+312.ogg  Bluebird - Island pulse - 100 BPM  9.6 seconds
+313.ogg  Clementine - Island pulse - 102 BPM  9.41 seconds
+314.ogg  Daybreak - Island pulse - 104 BPM  9.23 seconds
+315.ogg  Ember - Island pulse - 106 BPM  9.06 seconds
+316.ogg  Feather - Island pulse - 108 BPM  8.89 seconds
+317.ogg  Glow - Island pulse - 110 BPM  8.73 seconds
+318.ogg  Homeward - Island pulse - 112 BPM  8.57 seconds
+319.ogg  Ink - Island pulse - 114 BPM  8.42 seconds
+320.ogg  Joy - Island pulse - 98 BPM  9.8 seconds
+321.ogg  Keepsake - Island pulse - 100 BPM  9.6 seconds
+322.ogg  Lantern - Island pulse - 102 BPM  9.41 seconds
+323.ogg  Marigold - Island pulse - 104 BPM  9.23 seconds
+324.ogg  Nectar - Island pulse - 106 BPM  9.06 seconds
+325.ogg  Orbit - Island pulse - 108 BPM  8.89 seconds
+326.ogg  Promise - Island pulse - 110 BPM  8.73 seconds
+327.ogg  Quartz - Island pulse - 112 BPM  8.57 seconds
+328.ogg  Riverside - Island pulse - 114 BPM  8.42 seconds
+329.ogg  Skylight - Island pulse - 98 BPM  9.8 seconds
+330.ogg  Tide - Island pulse - 100 BPM  9.6 seconds
+331.ogg  Uptown - Island pulse - 102 BPM  9.41 seconds
+332.ogg  Velvet - Island pulse - 104 BPM  9.23 seconds
+333.ogg  Willow - Island pulse - 106 BPM  9.06 seconds
+334.ogg  Crossroads - Island pulse - 108 BPM  8.89 seconds
+335.ogg  Yesterday - Island pulse - 110 BPM  8.73 seconds
+336.ogg  Zenith - Island pulse - 112 BPM  8.57 seconds
+337.ogg  Afterglow - Island pulse - 114 BPM  8.42 seconds
+
+Music | Night synth
+338.ogg  Arrival - Night synth - 96 BPM  10.0 seconds
+339.ogg  Bluebird - Night synth - 98 BPM  9.8 seconds
+340.ogg  Clementine - Night synth - 100 BPM  9.6 seconds
+341.ogg  Daybreak - Night synth - 102 BPM  9.41 seconds
+342.ogg  Ember - Night synth - 104 BPM  9.23 seconds
+343.ogg  Feather - Night synth - 106 BPM  9.06 seconds
+344.ogg  Glow - Night synth - 108 BPM  8.89 seconds
+345.ogg  Homeward - Night synth - 110 BPM  8.73 seconds
+346.ogg  Ink - Night synth - 112 BPM  8.57 seconds
+347.ogg  Joy - Night synth - 96 BPM  10.0 seconds
+348.ogg  Keepsake - Night synth - 98 BPM  9.8 seconds
+349.ogg  Lantern - Night synth - 100 BPM  9.6 seconds
+350.ogg  Marigold - Night synth - 102 BPM  9.41 seconds
+351.ogg  Nectar - Night synth - 104 BPM  9.23 seconds
+352.ogg  Orbit - Night synth - 106 BPM  9.06 seconds
+353.ogg  Promise - Night synth - 108 BPM  8.89 seconds
+354.ogg  Quartz - Night synth - 110 BPM  8.73 seconds
+355.ogg  Riverside - Night synth - 112 BPM  8.57 seconds
+356.ogg  Skylight - Night synth - 96 BPM  10.0 seconds
+357.ogg  Tide - Night synth - 98 BPM  9.8 seconds
+358.ogg  Uptown - Night synth - 100 BPM  9.6 seconds
+359.ogg  Velvet - Night synth - 102 BPM  9.41 seconds
+360.ogg  Willow - Night synth - 104 BPM  9.23 seconds
+361.ogg  Crossroads - Night synth - 106 BPM  9.06 seconds
+362.ogg  Yesterday - Night synth - 108 BPM  8.89 seconds
+363.ogg  Zenith - Night synth - 110 BPM  8.73 seconds
+364.ogg  Afterglow - Night synth - 112 BPM  8.57 seconds
+
+Music | Folk plucks
+365.ogg  Arrival - Folk plucks - 106 BPM  9.06 seconds
+366.ogg  Bluebird - Folk plucks - 108 BPM  8.89 seconds
+367.ogg  Clementine - Folk plucks - 110 BPM  8.73 seconds
+368.ogg  Daybreak - Folk plucks - 112 BPM  8.57 seconds
+369.ogg  Ember - Folk plucks - 114 BPM  8.42 seconds
+370.ogg  Feather - Folk plucks - 116 BPM  8.28 seconds
+371.ogg  Glow - Folk plucks - 118 BPM  8.14 seconds
+372.ogg  Homeward - Folk plucks - 120 BPM  8.0 seconds
+373.ogg  Ink - Folk plucks - 122 BPM  7.87 seconds
+374.ogg  Joy - Folk plucks - 106 BPM  9.06 seconds
+375.ogg  Keepsake - Folk plucks - 108 BPM  8.89 seconds
+376.ogg  Lantern - Folk plucks - 110 BPM  8.73 seconds
+377.ogg  Marigold - Folk plucks - 112 BPM  8.57 seconds
+378.ogg  Nectar - Folk plucks - 114 BPM  8.42 seconds
+379.ogg  Orbit - Folk plucks - 116 BPM  8.28 seconds
+380.ogg  Promise - Folk plucks - 118 BPM  8.14 seconds
+381.ogg  Quartz - Folk plucks - 120 BPM  8.0 seconds
+382.ogg  Riverside - Folk plucks - 122 BPM  7.87 seconds
+383.ogg  Skylight - Folk plucks - 106 BPM  9.06 seconds
+384.ogg  Tide - Folk plucks - 108 BPM  8.89 seconds
+385.ogg  Uptown - Folk plucks - 110 BPM  8.73 seconds
+386.ogg  Velvet - Folk plucks - 112 BPM  8.57 seconds
+387.ogg  Willow - Folk plucks - 114 BPM  8.42 seconds
+388.ogg  Crossroads - Folk plucks - 116 BPM  8.28 seconds
+389.ogg  Yesterday - Folk plucks - 118 BPM  8.14 seconds
+390.ogg  Zenith - Folk plucks - 120 BPM  8.0 seconds
+391.ogg  Afterglow - Folk plucks - 122 BPM  7.87 seconds
+
+Music | Jazz lounge
+392.ogg  Arrival - Jazz lounge - 112 BPM  8.57 seconds
+393.ogg  Bluebird - Jazz lounge - 114 BPM  8.42 seconds
+394.ogg  Clementine - Jazz lounge - 116 BPM  8.28 seconds
+395.ogg  Daybreak - Jazz lounge - 118 BPM  8.14 seconds
+396.ogg  Ember - Jazz lounge - 120 BPM  8.0 seconds
+397.ogg  Feather - Jazz lounge - 122 BPM  7.87 seconds
+398.ogg  Glow - Jazz lounge - 124 BPM  7.74 seconds
+399.ogg  Homeward - Jazz lounge - 126 BPM  7.62 seconds
+400.ogg  Ink - Jazz lounge - 128 BPM  7.5 seconds
+401.ogg  Joy - Jazz lounge - 112 BPM  8.57 seconds
+402.ogg  Keepsake - Jazz lounge - 114 BPM  8.42 seconds
+403.ogg  Lantern - Jazz lounge - 116 BPM  8.28 seconds
+404.ogg  Marigold - Jazz lounge - 118 BPM  8.14 seconds
+405.ogg  Nectar - Jazz lounge - 120 BPM  8.0 seconds
+406.ogg  Orbit - Jazz lounge - 122 BPM  7.87 seconds
+407.ogg  Promise - Jazz lounge - 124 BPM  7.74 seconds
+408.ogg  Quartz - Jazz lounge - 126 BPM  7.62 seconds
+409.ogg  Riverside - Jazz lounge - 128 BPM  7.5 seconds
+410.ogg  Skylight - Jazz lounge - 112 BPM  8.57 seconds
+411.ogg  Tide - Jazz lounge - 114 BPM  8.42 seconds
+412.ogg  Uptown - Jazz lounge - 116 BPM  8.28 seconds
+413.ogg  Velvet - Jazz lounge - 118 BPM  8.14 seconds
+414.ogg  Willow - Jazz lounge - 120 BPM  8.0 seconds
+415.ogg  Crossroads - Jazz lounge - 122 BPM  7.87 seconds
+416.ogg  Yesterday - Jazz lounge - 124 BPM  7.74 seconds
+417.ogg  Zenith - Jazz lounge - 126 BPM  7.62 seconds
+418.ogg  Afterglow - Jazz lounge - 128 BPM  7.5 seconds
+
+Music | Dance floor
+419.ogg  Arrival - Dance floor - 120 BPM  8.0 seconds
+420.ogg  Bluebird - Dance floor - 122 BPM  7.87 seconds
+421.ogg  Clementine - Dance floor - 124 BPM  7.74 seconds
+422.ogg  Daybreak - Dance floor - 126 BPM  7.62 seconds
+423.ogg  Ember - Dance floor - 128 BPM  7.5 seconds
+424.ogg  Feather - Dance floor - 130 BPM  7.38 seconds
+425.ogg  Glow - Dance floor - 132 BPM  7.27 seconds
+426.ogg  Homeward - Dance floor - 134 BPM  7.16 seconds
+427.ogg  Ink - Dance floor - 136 BPM  7.06 seconds
+428.ogg  Joy - Dance floor - 120 BPM  8.0 seconds
+429.ogg  Keepsake - Dance floor - 122 BPM  7.87 seconds
+430.ogg  Lantern - Dance floor - 124 BPM  7.74 seconds
+431.ogg  Marigold - Dance floor - 126 BPM  7.62 seconds
+432.ogg  Nectar - Dance floor - 128 BPM  7.5 seconds
+433.ogg  Orbit - Dance floor - 130 BPM  7.38 seconds
+434.ogg  Promise - Dance floor - 132 BPM  7.27 seconds
+435.ogg  Quartz - Dance floor - 134 BPM  7.16 seconds
+436.ogg  Riverside - Dance floor - 136 BPM  7.06 seconds
+437.ogg  Skylight - Dance floor - 120 BPM  8.0 seconds
+438.ogg  Tide - Dance floor - 122 BPM  7.87 seconds
+439.ogg  Uptown - Dance floor - 124 BPM  7.74 seconds
+440.ogg  Velvet - Dance floor - 126 BPM  7.62 seconds
+441.ogg  Willow - Dance floor - 128 BPM  7.5 seconds
+442.ogg  Crossroads - Dance floor - 130 BPM  7.38 seconds
+443.ogg  Yesterday - Dance floor - 132 BPM  7.27 seconds
+444.ogg  Zenith - Dance floor - 134 BPM  7.16 seconds
+445.ogg  Afterglow - Dance floor - 136 BPM  7.06 seconds
+
+Music | Quiet piano
+446.ogg  Arrival - Quiet piano - 60 BPM  16.0 seconds
+447.ogg  Bluebird - Quiet piano - 62 BPM  15.48 seconds
+448.ogg  Clementine - Quiet piano - 64 BPM  15.0 seconds
+449.ogg  Daybreak - Quiet piano - 66 BPM  14.55 seconds
+450.ogg  Ember - Quiet piano - 68 BPM  14.12 seconds
+451.ogg  Feather - Quiet piano - 70 BPM  13.71 seconds
+452.ogg  Glow - Quiet piano - 72 BPM  13.33 seconds
+453.ogg  Homeward - Quiet piano - 74 BPM  12.97 seconds
+454.ogg  Ink - Quiet piano - 76 BPM  12.63 seconds
+455.ogg  Joy - Quiet piano - 60 BPM  16.0 seconds
+456.ogg  Keepsake - Quiet piano - 62 BPM  15.48 seconds
+457.ogg  Lantern - Quiet piano - 64 BPM  15.0 seconds
+458.ogg  Marigold - Quiet piano - 66 BPM  14.55 seconds
+459.ogg  Nectar - Quiet piano - 68 BPM  14.12 seconds
+460.ogg  Orbit - Quiet piano - 70 BPM  13.71 seconds
+461.ogg  Promise - Quiet piano - 72 BPM  13.33 seconds
+462.ogg  Quartz - Quiet piano - 74 BPM  12.97 seconds
+463.ogg  Riverside - Quiet piano - 76 BPM  12.63 seconds
+464.ogg  Skylight - Quiet piano - 60 BPM  16.0 seconds
+465.ogg  Tide - Quiet piano - 62 BPM  15.48 seconds
+466.ogg  Uptown - Quiet piano - 64 BPM  15.0 seconds
+467.ogg  Velvet - Quiet piano - 66 BPM  14.55 seconds
+468.ogg  Willow - Quiet piano - 68 BPM  14.12 seconds
+469.ogg  Crossroads - Quiet piano - 70 BPM  13.71 seconds
+470.ogg  Yesterday - Quiet piano - 72 BPM  13.33 seconds
+471.ogg  Zenith - Quiet piano - 74 BPM  12.97 seconds
+472.ogg  Afterglow - Quiet piano - 76 BPM  12.63 seconds
+
+Music | Dream bells
+473.ogg  Arrival - Dream bells - 68 BPM  14.12 seconds
+474.ogg  Bluebird - Dream bells - 70 BPM  13.71 seconds
+475.ogg  Clementine - Dream bells - 72 BPM  13.33 seconds
+476.ogg  Daybreak - Dream bells - 74 BPM  12.97 seconds
+477.ogg  Ember - Dream bells - 76 BPM  12.63 seconds
+478.ogg  Feather - Dream bells - 78 BPM  12.31 seconds
+479.ogg  Glow - Dream bells - 80 BPM  12.0 seconds
+480.ogg  Homeward - Dream bells - 82 BPM  11.71 seconds
+481.ogg  Ink - Dream bells - 84 BPM  11.43 seconds
+482.ogg  Joy - Dream bells - 68 BPM  14.12 seconds
+483.ogg  Keepsake - Dream bells - 70 BPM  13.71 seconds
+484.ogg  Lantern - Dream bells - 72 BPM  13.33 seconds
+485.ogg  Marigold - Dream bells - 74 BPM  12.97 seconds
+486.ogg  Nectar - Dream bells - 76 BPM  12.63 seconds
+487.ogg  Orbit - Dream bells - 78 BPM  12.31 seconds
+488.ogg  Promise - Dream bells - 80 BPM  12.0 seconds
+489.ogg  Quartz - Dream bells - 82 BPM  11.71 seconds
+490.ogg  Riverside - Dream bells - 84 BPM  11.43 seconds
+491.ogg  Skylight - Dream bells - 68 BPM  14.12 seconds
+492.ogg  Tide - Dream bells - 70 BPM  13.71 seconds
+493.ogg  Uptown - Dream bells - 72 BPM  13.33 seconds
+494.ogg  Velvet - Dream bells - 74 BPM  12.97 seconds
+495.ogg  Willow - Dream bells - 76 BPM  12.63 seconds
+496.ogg  Crossroads - Dream bells - 78 BPM  12.31 seconds
+497.ogg  Yesterday - Dream bells - 80 BPM  12.0 seconds
+498.ogg  Zenith - Dream bells - 82 BPM  11.71 seconds
+499.ogg  Afterglow - Dream bells - 84 BPM  11.43 seconds
